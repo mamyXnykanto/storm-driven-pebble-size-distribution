@@ -138,16 +138,4 @@ dmypy.json
 # Pyre type checker
 .pyre/
 
-models/
-*.keras
-*.pt
-*.h5
-*.ckpt
-
-# data / images lourdes
-examples/
-*.jpg
-*.png
-*.tif
-
-examples/unet_training/Patches/
+models/sam2.1_hiera_large.pt
